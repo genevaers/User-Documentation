@@ -1,3 +1,9 @@
+---
+title: "WRITE statements"
+parent: "Extract-Phase Record Logic (ERL)"
+grand_parent: "Reference"
+nav_order: 3
+---
 {: .no_toc}
 # WRITE Statements in Extract Record Logic
 

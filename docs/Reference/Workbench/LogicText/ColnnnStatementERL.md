@@ -1,3 +1,9 @@
+---
+title: "COL.nnn statements"
+parent: "Extract-Phase Record Logic (ERL)"
+grand_parent: "Reference"
+nav_order: 1
+---
 {: .no_toc}
 # COL.nnn in Extract-Phase Record Logic
 

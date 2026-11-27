@@ -1,3 +1,9 @@
+---
+title: "Workbench Keyboard Shortcuts"
+parent: "Reference"
+nav_order: 3
+nav_heading: "Workbench"
+---
 # Workbench keyboard shortcuts 
 
 {: .no_toc}

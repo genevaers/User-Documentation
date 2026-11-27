@@ -20,10 +20,7 @@
 
 title: GenevaERS User Documentation
 email: your-email@example.com
-description: 
-  GenevaERS  
-    <br/>
-  The Single-Pass Optimization Engine
+description: GenevaERS - The Single-Pass Optimization Engine
 # baseurl: "/UserDocs" # the subpath of your site, e.g. /blog
 url: "https://genevaers.github.io" 
 # the base hostname & protocol for your site, e.g. http://example.com
@@ -31,20 +28,71 @@ twitter_username: jekyllrb
 github_username:  jekyll
 
 # Build settings
-# theme: "Just-the-docs"
-# remote_theme: pmarsceill/just-the-docs
-# plugins:
-#   - jekyll-feed
-remote_theme: pages-themes/cayman@v0.2.0
+# GitHub Pages cannot load Just the Docs with 'theme:', so it is loaded as a remote theme.
+remote_theme: just-the-docs/just-the-docs@v0.12.0
 plugins:
-- jekyll-remote-theme # add this line to the plugins list if you already have one
+- jekyll-remote-theme
 - jekyll-sitemap
 
 logo: "/images/genevaers-color.svg"
 color_scheme: geneva
-# The following disables the 'View on Github' button in the theme Cayman
-github:
-  is_project_page: false
+
+# Just the Docs settings
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Back to top"
+nav_sort: case_insensitive
+
+# Every page uses the Just the Docs default layout.
+# Pages that exist only to be pulled into other pages with include_relative
+# are kept out of the navigation and the search index.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+  # Show each page's ## headings under its entry in the side navigation.
+  # Set nav_headings: false in a page's front matter to turn it off for that page.
+  - scope:
+      path: ""
+    values:
+      nav_headings: true
+  - scope:
+      path: "AdvancedFeatures/MetaData/includes"
+    values:
+      nav_exclude: true
+      search_exclude: true
+  - scope:
+      path: "Reference/includes"
+    values:
+      nav_exclude: true
+      search_exclude: true
+  - scope:
+      path: "Reference/Workbench/includes"
+    values:
+      nav_exclude: true
+      search_exclude: true
+  - scope:
+      path: "Reference/Workbench/LogicText/Descriptions"
+    values:
+      nav_exclude: true
+      search_exclude: true
+  - scope:
+      path: "Reference/Workbench/LogicText/Examples"
+    values:
+      nav_exclude: true
+      search_exclude: true
+  - scope:
+      path: "Reference/Workbench/LogicText/SyntaxDiagrams"
+    values:
+      nav_exclude: true
+      search_exclude: true
+  - scope:
+      path: "README.md"
+    values:
+      nav_exclude: true
+      search_exclude: true
 #
 # Exclude from processing.
 # The following items will not be processed, by default.

@@ -1,3 +1,8 @@
+---
+title: "Running the View"
+parent: "Setup and Use"
+nav_order: 6
+---
 ## Running the view
 
 If you haven't installed the Demo, then it is highly recommended you do. [Find the Demo here.](https://genevaers.github.io/Demo/)

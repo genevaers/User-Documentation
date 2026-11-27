@@ -1,3 +1,10 @@
+---
+title: "Extract-Phase Record Logic (ERL)"
+parent: "Reference"
+nav_order: 6
+has_children: true
+has_toc: false
+---
 # Extract-Phase Record Logic (ERL)
 
 ## Introduction

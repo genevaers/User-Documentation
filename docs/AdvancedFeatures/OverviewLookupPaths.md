@@ -1,3 +1,8 @@
+---
+title: "Overview of Lookup Paths"
+parent: "Advanced Features"
+nav_order: 5
+---
 {: .no_toc}
 # Lookup Paths Overview
 

@@ -1,0 +1,58 @@
+// Cayman-style touches on top of Just the Docs.
+// The colours of the sidebar, links and background come from color_schemes/geneva.scss.
+
+$cayman-blue: #155799;
+$cayman-green: #159957;
+$cayman-heading: #567482;
+
+// Cayman's gradient banner, used for the bar above the page content.
+.main-header {
+  background-image: linear-gradient(120deg, $cayman-green, $cayman-blue);
+  border-bottom: 0;
+}
+
+.main-header .search-input {
+  background-color: rgba(255, 255, 255, 0.95);
+}
+
+.main-header .aux-nav .aux-nav-list-item a {
+  color: #fff;
+}
+
+// Cayman's heading colours.
+.main-content h1,
+.main-content h2 {
+  color: $cayman-green;
+  font-weight: 400;
+}
+
+.main-content h3,
+.main-content h4,
+.main-content h5,
+.main-content h6 {
+  color: $cayman-heading;
+  font-weight: 400;
+}
+
+// Cayman's rounded code blocks and bordered images.
+.main-content pre,
+.main-content div.highlighter-rouge {
+  border-radius: 0.5rem;
+}
+
+.main-content img {
+  max-width: 100%;
+}
+
+// Group headings in the side navigation (set with `nav_heading` in page front matter).
+.nav-list .nav-list-heading {
+  padding: 1rem 1rem 0.25rem;
+  margin: 0.5rem 0 0;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: $cayman-heading;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border-top: 1px solid rgba($cayman-heading, 0.25);
+  pointer-events: none;
+}

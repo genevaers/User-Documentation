@@ -1,3 +1,8 @@
+---
+title: "Create Control Records"
+parent: "Advanced Features"
+nav_order: 15
+---
 {: .no_toc}
 # Control Records
 

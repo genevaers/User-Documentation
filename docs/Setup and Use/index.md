@@ -1,3 +1,9 @@
+---
+title: "Setup and Use"
+nav_order: 20
+has_children: true
+has_toc: false
+---
 # Setup and Use
 
 ## Installation 

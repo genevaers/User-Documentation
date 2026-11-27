@@ -1,3 +1,8 @@
+---
+title: "WRITE Statements"
+parent: "Advanced Features"
+nav_order: 9
+---
 {: .no_toc}
 # WRITE statements
 

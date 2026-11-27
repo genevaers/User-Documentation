@@ -1,3 +1,9 @@
+---
+title: "SKIP and SKIPIF"
+parent: "Extract-Phase Record Filter (ERF)"
+grand_parent: "Reference"
+nav_order: 3
+---
 {: .no_toc}
 # SKIP and SKIPIF in Extract-Phase Record Filters
 

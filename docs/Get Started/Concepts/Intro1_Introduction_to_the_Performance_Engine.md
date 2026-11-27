@@ -1,3 +1,8 @@
+---
+title: "Performance Engine Introduction"
+parent: "Get Started"
+nav_order: 2
+---
 ## Introduction to the GenevaERS Performance Engine
 
 ![Diagram of GenevaERS components.](../../images/Module2-GenevaERS_Performance_Engine_Overview/Module2_Slide3.jpeg) 

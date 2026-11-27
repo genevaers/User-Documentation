@@ -1,3 +1,8 @@
+---
+title: "GVBMR95E DD statements"
+parent: "Reference"
+nav_order: 16
+---
 # GVBMR95E DD Statements 	
 
 ## Input
