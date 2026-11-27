@@ -1,3 +1,9 @@
+---
+title: "IF statements"
+parent: "Extract-Phase Record Logic (ERL)"
+grand_parent: "Reference"
+nav_order: 2
+---
 {: .no_toc}
 ## IF statements (Extract-Phase Record Logic)
 

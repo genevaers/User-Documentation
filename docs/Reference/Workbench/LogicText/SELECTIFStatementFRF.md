@@ -1,3 +1,9 @@
+---
+title: "SELECTIF statements"
+parent: "Format-Phase Record Filter (FRF)"
+grand_parent: "Reference"
+nav_order: 2
+---
 {: .no_toc}
 # SELECTIF statements <br>in Format-Phase Record Filters
 

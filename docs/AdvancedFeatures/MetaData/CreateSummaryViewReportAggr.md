@@ -1,3 +1,9 @@
+---
+title: "Aggregated Report"
+parent: "Create Views"
+grand_parent: "Advanced Features"
+nav_order: 7
+---
 {: .no_toc}
 # Create a Summary Report 
 

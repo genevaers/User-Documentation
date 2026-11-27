@@ -1,3 +1,8 @@
+---
+title: "Example 4: Adding column logic"
+parent: "Setup and Use"
+nav_order: 4
+---
 ## Example 4: Adding column logic
 
 GenevaERS provides column assignment logic and column calculations, which use GenevaERS logic text. Column logic is used to populate output columns with field values, constants, or calculations.

@@ -1,3 +1,8 @@
+---
+title: "GVBRCA parameters"
+parent: "Reference"
+nav_order: 13
+---
 # Run-Control App (RCA) Parameter File Syntax
 
 <!-- put examples at bottom 

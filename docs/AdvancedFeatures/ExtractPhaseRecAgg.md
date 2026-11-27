@@ -1,3 +1,8 @@
+---
+title: "Extract-Phase Record Aggregation"
+parent: "Advanced Features"
+nav_order: 8
+---
 # Extract-Phase Record Aggregation  
 
 To create summarized outputs the GenevaERS format-phase must be used. Except for producing the Extract File formatted records, the extract-phase typically plays no role in summarization. The one exception is Extract-Phase Record Aggregation or ERA. With ERA, some level of summarization occurs at extract time.

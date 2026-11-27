@@ -1,3 +1,9 @@
+---
+title: "COL.nnn statements"
+parent: "Format-Phase Record Filter (FRF)"
+grand_parent: "Reference"
+nav_order: 1
+---
 {: .no_toc}
 ## COL.nnn (Format-Phase Record Filter)
 

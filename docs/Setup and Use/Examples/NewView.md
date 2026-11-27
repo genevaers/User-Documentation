@@ -1,3 +1,8 @@
+---
+title: "Example 1: Creating a new view"
+parent: "Setup and Use"
+nav_order: 1
+---
 ## Example 1: Creating a new View
 
 In this example you will create a view that reads the order item files and performs a simple data transformation, writing out only the order ID, product ID and quantity. For this you need to define an Extract-Phase only view.

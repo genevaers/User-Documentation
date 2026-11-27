@@ -1,3 +1,8 @@
+---
+title: "Example 3: Adding a lookup field"
+parent: "Setup and Use"
+nav_order: 3
+---
 ## Example 3: Adding a Lookup field 
 
 GenevaERS allows users to combine data, or "lookup" data from different files for selection tests or inclusion in an output. 

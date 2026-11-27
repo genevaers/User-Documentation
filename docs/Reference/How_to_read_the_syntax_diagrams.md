@@ -1,3 +1,8 @@
+---
+title: "How to read syntax diagrams"
+parent: "Reference"
+nav_order: 1
+---
 # How to read the syntax diagrams
 
 The following structures are used in describing the syntax of GenevaERS program control statements and the GenevaERS logic text language.    

@@ -1,3 +1,8 @@
+---
+title: "GVBMR95E parameters"
+parent: "Reference"
+nav_order: 18
+---
 {: .no_toc}
 # GVBMR95 Parameter File Syntax
 
