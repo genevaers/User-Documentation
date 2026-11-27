@@ -94,6 +94,10 @@ defaults:
       nav_exclude: true
       search_exclude: true
 #
+# Contributor guide: kept in the repository but not published on the site.
+exclude:
+  - MAINTAINING.md
+#
 # Exclude from processing.
 # The following items will not be processed, by default.
 # Any item listed under the `exclude:` key here will be automatically added to
