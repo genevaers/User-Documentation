@@ -2,8 +2,6 @@
 title: "Extract-Phase Column Logic (ECL)"
 parent: "Reference"
 nav_order: 4
-has_children: true
-has_toc: false
 ---
 # Extract-Phase Column Logic (ECL)
 
