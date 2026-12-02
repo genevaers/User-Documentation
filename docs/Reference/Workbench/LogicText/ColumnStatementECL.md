@@ -1,8 +1,6 @@
 ---
 title: "COLUMN and COL.nnn statements"
-parent: "Extract-Phase Column Logic (ECL)"
-grand_parent: "Reference"
-nav_order: 1
+nav_exclude: true
 ---
 {: .no_toc}
 # COLUMN & COL.nnn statements <br>(Extract-Phase Column Logic)

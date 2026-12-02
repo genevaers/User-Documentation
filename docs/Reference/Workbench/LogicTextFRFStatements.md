@@ -2,8 +2,6 @@
 title: "Format-Phase Record Filter (FRF)"
 parent: "Reference"
 nav_order: 8
-has_children: true
-has_toc: false
 ---
 # Format-Phase Record Filter (FRF)
 

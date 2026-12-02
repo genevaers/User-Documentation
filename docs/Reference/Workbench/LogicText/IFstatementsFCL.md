@@ -1,8 +1,6 @@
 ---
 title: "IF statements"
-parent: "Format-Phase Column Logic (FCL)"
-grand_parent: "Reference"
-nav_order: 2
+nav_exclude: true
 ---
 {: .no_toc}
 # IF statements (Format-Phase Column Logic)

@@ -1,8 +1,6 @@
 ---
 title: "SELECT and SELECTIF"
-parent: "Extract-Phase Record Filter (ERF)"
-grand_parent: "Reference"
-nav_order: 2
+nav_exclude: true
 ---
 {: .no_toc}
 # SELECT and SELECTIF in Extract-Phase Record Filters

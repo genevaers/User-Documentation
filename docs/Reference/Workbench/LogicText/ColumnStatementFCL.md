@@ -1,8 +1,6 @@
 ---
 title: "COLUMN and COL.nnn statements"
-parent: "Format-Phase Column Logic (FCL)"
-grand_parent: "Reference"
-nav_order: 1
+nav_exclude: true
 ---
 {: .no_toc}
 ## COLUMN & COL.nnn statements <br>(Format-Phase Column Logic)

@@ -1,8 +1,6 @@
 ---
 title: "WRITE statements"
-parent: "Extract-Phase Column Logic (ECL)"
-grand_parent: "Reference"
-nav_order: 3
+nav_exclude: true
 ---
 {: .no_toc}
 # WRITE statements in Extract-Phase Column Logic 

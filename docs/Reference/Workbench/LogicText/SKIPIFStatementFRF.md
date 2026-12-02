@@ -1,8 +1,6 @@
 ---
 title: "SKIPIF statements"
-parent: "Format-Phase Record Filter (FRF)"
-grand_parent: "Reference"
-nav_order: 3
+nav_exclude: true
 ---
 {: .no_toc}
 # SKIPIF statements <br> in Format-Phase Record Filter 

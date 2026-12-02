@@ -1,8 +1,6 @@
 ---
 title: "IF statements"
-parent: "Extract-Phase Record Filter (ERF)"
-grand_parent: "Reference"
-nav_order: 1
+nav_exclude: true
 ---
 {: .no_toc}
 # If statements (Extract-Phase Record Filter) 
