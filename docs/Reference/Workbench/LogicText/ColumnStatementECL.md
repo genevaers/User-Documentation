@@ -1,3 +1,7 @@
+---
+title: "COLUMN and COL.nnn statements"
+nav_exclude: true
+---
 {: .no_toc}
 # COLUMN & COL.nnn statements <br>(Extract-Phase Column Logic)
 

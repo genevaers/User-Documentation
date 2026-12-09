@@ -1,3 +1,8 @@
+---
+title: "Example 2: Adding a filter"
+parent: "Setup and Use"
+nav_order: 2
+---
 ## Example 2: Add a filter
 
 GenevaERS record filters use conditional processing to include or exclude records, based upon specific criteria. Extract-Phase record filtering is performed on the source records during the Extract Phase. There is also output record filtering which is performed in the format phase.

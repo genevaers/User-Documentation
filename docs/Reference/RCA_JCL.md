@@ -1,3 +1,8 @@
+---
+title: "GVBRCA JCL"
+parent: "Reference"
+nav_order: 14
+---
 # JCL and parameters to run RCA
 
 These instructions are intended for executing GeneversERS RCA on ZOS. The Run Control Application can take input either from data contained in a DB2 schema defined for GenevaERS, or from XML files exported via Workbench. Example JCL is available in GenevaERS Workbench and Demo repositories.

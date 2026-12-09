@@ -1,3 +1,8 @@
+---
+title: "Create Lookup Paths"
+parent: "Advanced Features"
+nav_order: 21
+---
 {: .no_toc}
 # Lookup Paths
 

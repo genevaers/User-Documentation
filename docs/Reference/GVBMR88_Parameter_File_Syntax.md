@@ -1,3 +1,8 @@
+---
+title: "GVBMR88 parameters"
+parent: "Reference"
+nav_order: 23
+---
  {: .no_toc}
 
 # GVBMR88 Parameter File Syntax

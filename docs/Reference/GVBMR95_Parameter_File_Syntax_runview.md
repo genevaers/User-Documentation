@@ -1,3 +1,8 @@
+---
+title: "GVBMR95E runviews"
+parent: "Reference"
+nav_order: 21
+---
 {: .no_toc}
 # GVBMR95 Parameter File Syntax
 

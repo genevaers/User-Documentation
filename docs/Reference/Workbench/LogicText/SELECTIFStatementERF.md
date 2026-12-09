@@ -1,3 +1,7 @@
+---
+title: "SELECT and SELECTIF"
+nav_exclude: true
+---
 {: .no_toc}
 # SELECT and SELECTIF in Extract-Phase Record Filters
 

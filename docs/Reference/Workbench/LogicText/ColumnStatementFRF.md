@@ -1,3 +1,7 @@
+---
+title: "COL.nnn statements"
+nav_exclude: true
+---
 {: .no_toc}
 ## COL.nnn (Format-Phase Record Filter)
 

@@ -1,3 +1,9 @@
+---
+title: "Create Views"
+parent: "Advanced Features"
+nav_order: 18
+has_children: true
+---
 {: .no_toc}
 # Create Views
 

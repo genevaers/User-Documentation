@@ -1,3 +1,8 @@
+---
+title: "Column Assignment"
+parent: "Advanced Features"
+nav_order: 1
+---
 {: .no_toc}
 # Column Assignment
 

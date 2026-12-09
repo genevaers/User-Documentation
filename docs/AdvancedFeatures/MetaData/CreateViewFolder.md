@@ -1,3 +1,8 @@
+---
+title: "Create View Folders"
+parent: "Advanced Features"
+nav_order: 19
+---
 {: .no_toc}
 # View Folders
 

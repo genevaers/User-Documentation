@@ -1,3 +1,7 @@
+---
+title: "Workbench Logic Text (all ECL)"
+nav_exclude: true
+---
 {: .no_toc}
 # Workbench logic text 
 

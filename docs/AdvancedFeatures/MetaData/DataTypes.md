@@ -1,3 +1,8 @@
+---
+title: "Data Types"
+parent: "Advanced Features"
+nav_order: 2
+---
 {: .no_toc}
 # Data Types
 

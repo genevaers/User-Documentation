@@ -1,3 +1,7 @@
+---
+title: "WRITE statements"
+nav_exclude: true
+---
 {: .no_toc}
 # WRITE Statements in Extract Record Logic
 

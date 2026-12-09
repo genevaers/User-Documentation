@@ -1,3 +1,7 @@
+---
+title: "IF statements"
+nav_exclude: true
+---
 {: .no_toc}
 ## IF statements (Extract-Phase Record Logic)
 

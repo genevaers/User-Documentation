@@ -1,3 +1,8 @@
+---
+title: "Format-Phase Column Logic (FCL)"
+parent: "Reference"
+nav_order: 7
+---
 # Format-Phase Column Logic (FCL)
 
 ## Introduction

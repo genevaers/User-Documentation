@@ -1,3 +1,8 @@
+---
+title: "Extract-Phase Column Logic (ECL)"
+parent: "Reference"
+nav_order: 4
+---
 # Extract-Phase Column Logic (ECL)
 
 ## Introduction

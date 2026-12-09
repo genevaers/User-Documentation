@@ -1,3 +1,8 @@
+---
+title: "Date Processing Functions"
+parent: "Advanced Features"
+nav_order: 7
+---
 {: .no_toc}
 # Date Processing Functions
 

@@ -1,3 +1,7 @@
+---
+title: "SKIP and SKIPIF"
+nav_exclude: true
+---
 {: .no_toc}
 # SKIP and SKIPIF in Extract-Phase Record Filters
 

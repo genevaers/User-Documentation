@@ -1,3 +1,9 @@
+---
+title: "Connect to the Workbench"
+parent: "Advanced Features"
+nav_order: 10
+nav_heading: "Workbench"
+---
 {: .no_toc}
 # Connect to the Workbench 
 

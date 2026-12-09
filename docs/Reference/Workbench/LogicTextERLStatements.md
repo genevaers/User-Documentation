@@ -1,3 +1,8 @@
+---
+title: "Extract-Phase Record Logic (ERL)"
+parent: "Reference"
+nav_order: 6
+---
 # Extract-Phase Record Logic (ERL)
 
 ## Introduction

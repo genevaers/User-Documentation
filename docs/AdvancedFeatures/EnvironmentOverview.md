@@ -1,3 +1,9 @@
+---
+title: "Workbench Environments Overview"
+parent: "Advanced Features"
+nav_order: 11
+nav_heading: "Administrator information"
+---
 # Workbench Environments
 
 An environment is a logical collection of metadata within the GenevaERS Workbench. The environment data is stored in a database. Typical types of environments are development, production, or training environments. Access to an environment can be restricted to sets of users with different permissions.
