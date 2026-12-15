@@ -14,7 +14,7 @@ table { font-size: 80% }
 | ddname         | Title                             | Required?              | DSORG | RECFM | LRECL |
 | :-             | :-                                | :-                     | :-    | :-    | -:    | 
 | MR88PARM       | GVBMR88 Parameter File            | No                     | PS    | FB    | 80    |
-| MR88VDP        | View Definition Parameters File   | Yes                    | PS    | VB    | 32756 |
+| MR88VDP        | View Definition Parameters File   | Yes                    | PS    | VB    | 8192 |
 | SORTIN         | Extract-Phase Work File *(1)* | If SORT_EXTRACT_FILE=Y | PS    | VB    | 8192-32756 |
 | SYSIN          | SORT Control Statement File *(2)* | If SORT_EXTRACT_FILE=Y | PS    | FB    | 80    |
 | MR88HXE        | Extract-Phase Work File           | If SORT_EXTRACT_FILE=N | PS    | VB    | 8192-32756 |
