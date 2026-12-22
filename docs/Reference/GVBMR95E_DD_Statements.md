@@ -7,10 +7,6 @@ nav_order: 16
 
 ## Input
 
-<style>
-table { font-size: 80% }
-</style>
-
   
 | ddname | Title | Required? | DSORG | RECFM | LRECL |
 |:-|:-|:-|:-|:-|-:|
@@ -18,8 +14,8 @@ table { font-size: 80% }
 | EXTRTPRM | Trace Parameter File | If TRACE=Y | PS | FB | 80 |
 | EXTRENVV | Environment Variable File | No | PS | FB | 80 |
 | RUNVIEWS | Run View List | No | PS | FB | 80 |
-| MR95VDP  | View Definition Parameters File | Yes | PS | VB | 32756 |
-| EXTRLTBL | Extract-Phase Logic Table | Yes | PS | VB | 32756 |
+| MR95VDP  | View Definition Parameters File | Yes | PS | VB | 8192 |
+| EXTRLTBL | Extract-Phase Logic Table | Yes | PS | VB | 8192 |
 | EXTRREH  | Reference Extract Header File | Yes | PS | FB | 100 |
 | REFR*nnn* | Reference-Phase Work File *nnn* | A file is required for every lookup table used in the current set of views | PS | VB | 4144 |
 | *User-Defined* | Source Data Files | A file is required for every source file used in the current set of views | PS | *User-Defined* | *User-Defined* |

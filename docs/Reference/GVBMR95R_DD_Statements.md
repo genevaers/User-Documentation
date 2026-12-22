@@ -17,8 +17,8 @@ table { font-size: 80% }
 | REFRPARM | GVBMR95R Parameter File | No | PS | FB | 80 |
 | REFRTPRM | Trace Parameter File | If TRACE=Y | PS | FB | 80 |
 | REFRENVV | Environment Variable File | No | PS | FB | 80 |
-| MR95VDP  | View Definition Parameters File | Yes | PS | VB | 32756 |
-| REFRLTBL | Reference-Phase Logic Table | Yes | PS | VB | 32756 |
+| MR95VDP  | View Definition Parameters File | Yes | PS | VB | 8192 |
+| REFRLTBL | Reference-Phase Logic Table | Yes | PS | VB | 8192 |
 | *User-Defined* | Reference Data Files | A file is required for every lookup table used in the current set of views | PS | *User-Defined* | *User-Defined* |
   
 ## Output

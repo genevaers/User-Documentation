@@ -27,7 +27,7 @@ table { font-size: 80% }
 ||VDPRPT|VDP Report File|When VDP_REPORT=Y|PS|VB|255|
 ||XLTRPT|Extract-Phase Logic Table Report|When XLT_REPORT=Y|PS|VB|255|
 ||JLTRPT|Reference-Phase Logic Table Report|When JLT_REPORT=Y|PS|VB|255|
-||VDPXML *(3)*|VDP XML output (deprecated format) |When GENERATE_VDPXML=Y|PS|VB|8192|
+||VDPXML *(3)*|VDP XML output (deprecated format) |When GENERATE_VDPXML=Y|PO|VB|8192|
 ||RCARPT|RCA Control Report|Always|PS|VB|255|
 ||RCALOG|RCA Log File|Always|PS|VB|255|
 
@@ -38,7 +38,7 @@ Notes:
 ```
 //VDPXML DD DSN=VDPXML(MEMBER1),SPACE=(TRK,(100,5,5)),
 //          DISP=(NEW,CATLG),DSNTYPE=LIBRARY,
-//          DCB=(RECFM=VB,LRECL=8192,BLKSIZE=0),---
+//          DCB=(DSORG=PO,RECFM=VB,LRECL=8192,BLKSIZE=8196),---
 ```
 
 ## (when GENERATE_RC_FILES=N)
