@@ -1,3 +1,9 @@
+---
+title: "Reference"
+nav_order: 40
+has_children: true
+has_toc: false
+---
 ## Reference
 
 [How to read syntax diagrams](./How_to_read_the_syntax_diagrams.md)  

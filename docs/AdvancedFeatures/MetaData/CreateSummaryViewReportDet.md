@@ -1,3 +1,9 @@
+---
+title: "Detailed Report"
+parent: "Create Views"
+grand_parent: "Advanced Features"
+nav_order: 6
+---
 {: .no_toc}
 # Create a Detailed Report
 

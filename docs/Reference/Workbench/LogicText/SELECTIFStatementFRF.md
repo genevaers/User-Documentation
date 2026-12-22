@@ -1,3 +1,7 @@
+---
+title: "SELECTIF statements"
+nav_exclude: true
+---
 {: .no_toc}
 # SELECTIF statements <br>in Format-Phase Record Filters
 

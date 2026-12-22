@@ -1,3 +1,9 @@
+---
+title: "Extract-only view with source-record layout"
+parent: "Create Views"
+grand_parent: "Advanced Features"
+nav_order: 2
+---
 {: .no_toc}
 # Create Extract-only view with source-record layout
 

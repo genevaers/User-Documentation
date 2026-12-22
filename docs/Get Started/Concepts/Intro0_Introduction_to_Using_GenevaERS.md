@@ -1,3 +1,8 @@
+---
+title: "Workbench Introduction"
+parent: "Get Started"
+nav_order: 1
+---
 ## Configure GenevaERS
 
 The GenevaERS Workbench is used to define the data analysis and transformation you require the GenevaERS Performance Engine to do.

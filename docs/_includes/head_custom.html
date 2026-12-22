@@ -1,0 +1,8 @@
+{%- comment -%}
+  GenevaERS addition: flag read by _includes/js/custom.js.
+  Set `nav_headings: true` in page front matter or in _config.yml defaults to list
+  the page's second-level headings under its entry in the side navigation.
+{%- endcomment -%}
+{%- if page.nav_headings -%}
+<meta name="nav-headings" content="true">
+{%- endif -%}

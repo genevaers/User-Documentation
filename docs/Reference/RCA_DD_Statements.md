@@ -1,3 +1,8 @@
+---
+title: "GVBRCA DD statements"
+parent: "Reference"
+nav_order: 12
+---
 # Run-Control App (RCA) DD Statements  
 ## (when GENERATE_RC_FILES=Y)
 

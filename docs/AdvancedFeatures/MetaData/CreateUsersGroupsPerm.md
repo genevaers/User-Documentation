@@ -1,3 +1,8 @@
+---
+title: "Create Users, Groups and Permissions"
+parent: "Advanced Features"
+nav_order: 13
+---
 {: .no_toc}
 # Users, Groups and Permissions
 

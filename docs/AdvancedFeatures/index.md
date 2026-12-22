@@ -1,3 +1,9 @@
+---
+title: "Advanced Features"
+nav_order: 30
+has_children: true
+has_toc: false
+---
 
 ## Advanced Features
 

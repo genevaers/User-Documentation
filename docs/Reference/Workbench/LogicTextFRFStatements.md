@@ -1,3 +1,8 @@
+---
+title: "Format-Phase Record Filter (FRF)"
+parent: "Reference"
+nav_order: 8
+---
 # Format-Phase Record Filter (FRF)
 
 ## Introduction

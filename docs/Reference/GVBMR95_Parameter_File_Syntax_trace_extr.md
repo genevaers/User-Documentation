@@ -1,3 +1,8 @@
+---
+title: "GVBMR95E parameters for tracing"
+parent: "Reference"
+nav_order: 20
+---
 # GVBMR95 Parameter File Syntax
 
 # EXTRTPRM file  

@@ -1,3 +1,8 @@
+---
+title: "Concatenation operator"
+parent: "Logic Text Functions and Operators"
+grand_parent: "Reference"
+---
 {: .no_toc}
 #  Concatenation String Operator **&**
 

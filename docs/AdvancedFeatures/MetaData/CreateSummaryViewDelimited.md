@@ -1,3 +1,9 @@
+---
+title: "Summary view: delimited output"
+parent: "Create Views"
+grand_parent: "Advanced Features"
+nav_order: 5
+---
 {: .no_toc}
 # Create Summary View
 

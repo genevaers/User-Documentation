@@ -1,3 +1,8 @@
+---
+title: "Workbench Security Overview"
+parent: "Advanced Features"
+nav_order: 12
+---
 {: .no_toc}
 # Workbench Security Overview
 

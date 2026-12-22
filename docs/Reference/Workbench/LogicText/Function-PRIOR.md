@@ -1,3 +1,8 @@
+---
+title: "Function PRIOR"
+parent: "Logic Text Functions and Operators"
+grand_parent: "Reference"
+---
 {: .no_toc}
 # Function PRIOR 
 

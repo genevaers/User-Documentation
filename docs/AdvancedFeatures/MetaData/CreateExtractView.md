@@ -1,3 +1,9 @@
+---
+title: "Extract-only view with fixed-width fields"
+parent: "Create Views"
+grand_parent: "Advanced Features"
+nav_order: 1
+---
 {: .no_toc}
 # Create Extract-only view with fixed-width fields
 

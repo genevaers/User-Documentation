@@ -1,3 +1,7 @@
+---
+title: "WRITE statements"
+nav_exclude: true
+---
 {: .no_toc}
 # WRITE statements in Extract-Phase Column Logic 
 

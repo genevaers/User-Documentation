@@ -1,3 +1,7 @@
+---
+title: "SKIPIF statements"
+nav_exclude: true
+---
 {: .no_toc}
 # SKIPIF statements <br> in Format-Phase Record Filter 
 

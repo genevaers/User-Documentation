@@ -1,3 +1,8 @@
+---
+title: "Assignment and Comparison Rules"
+parent: "Reference"
+nav_order: 2
+---
 # **GenevaERS Assignment and Comparison Rules**
   
 

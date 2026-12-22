@@ -1,9 +1,7 @@
 ---
-layout: default
-title: "Rules for all Logic Text"
-parent: Workbench Logic Text Full Details
-
-nav_order: 99
+title: "Rules for All Logic Text"
+parent: "Reference"
+nav_order: 10
 ---
 # Rules for all logic text 
 {: .no_toc}

@@ -1,3 +1,9 @@
+---
+title: "How to use the RCA"
+parent: "Reference"
+nav_order: 11
+nav_heading: "Run Control App"
+---
 # How to use the Run-Control App (RCA)  
 
 The Run-Control App (RCA) can generate and examine GenevaERS run-control files: 

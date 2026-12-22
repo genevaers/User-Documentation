@@ -1,3 +1,9 @@
+---
+title: "Summary view: fixed-width, aggregated"
+parent: "Create Views"
+grand_parent: "Advanced Features"
+nav_order: 4
+---
 {: .no_toc}
 # Create Summary View
 

@@ -1,3 +1,9 @@
+---
+title: "Create LRs, LFs and PFs"
+parent: "Advanced Features"
+nav_order: 17
+nav_heading: "General user information"
+---
 {: .no_toc}
 
 # Create LRs, LFs and PFs

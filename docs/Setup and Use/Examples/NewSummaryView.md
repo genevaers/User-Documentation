@@ -1,3 +1,8 @@
+---
+title: "Example 5: Creating a summary view"
+parent: "Setup and Use"
+nav_order: 5
+---
 ## Example 5: Creating a summary view
 
 In this example you will create a view that reads the order item files, then calculates the total number of products per order and the total price of the order. This view requires a format phase to be defined, which will do the summarisation. For this example you will copy and modify the view created in [Example 1](./NewView.md).

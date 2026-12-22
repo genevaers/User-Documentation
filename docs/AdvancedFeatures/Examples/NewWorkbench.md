@@ -1,3 +1,8 @@
+---
+title: "Administrator Task Examples"
+parent: "Advanced Features"
+nav_order: 16
+---
 {: .no_toc}
 # Workbench Administrator Tasks  
 

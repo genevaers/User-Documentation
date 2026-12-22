@@ -1,3 +1,8 @@
+---
+title: "Manage Views"
+parent: "Advanced Features"
+nav_order: 20
+---
 {: .no_toc}
 
 # Manage Views

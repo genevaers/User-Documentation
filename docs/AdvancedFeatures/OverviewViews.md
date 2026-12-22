@@ -1,3 +1,8 @@
+---
+title: "Overview of Views"
+parent: "Advanced Features"
+nav_order: 4
+---
 {: .no_toc}
 # View Overview
 
